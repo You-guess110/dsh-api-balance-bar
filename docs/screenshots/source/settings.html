@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>DSH 通用设置 — 会话完成提示音</title>
+  <link rel="stylesheet" href="common.css">
+</head>
+<body>
+  <div class="titlebar">
+    <div class="tb-leading">
+      <span class="tb-icon">▣</span>
+      <span>应用</span>
+      <span>编辑</span>
+    </div>
+    <div class="tb-right">
+      <span class="demo-badge">DEMO · 演示数据</span>
+      <div class="window-controls"><span>—</span><span>□</span><span class="close">×</span></div>
+    </div>
+  </div>
+
+  <div class="settings-page">
+    <div class="settings-dialog">
+      <header class="settings-head">
+        <h1>设置</h1>
+        <span class="settings-close">×</span>
+      </header>
+      <div class="settings-body">
+        <nav class="settings-nav">
+          <div class="settings-tab">账号与余额</div>
+          <div class="settings-tab active">通用设置</div>
+          <div class="settings-tab">模型</div>
+          <div class="settings-tab">Agent 预设</div>
+          <div class="settings-nav-foot">打开配置文件</div>
+        </nav>
+        <section class="settings-content">
+          <h2>通用设置</h2>
+
+          <div class="settings-group">
+            <h3>界面偏好</h3>
+            <div class="settings-card">
+              <div class="setting-row">
+                <div>
+                  <div class="setting-title">语言</div>
+                  <div class="setting-desc">在界面上使用的语言。</div>
+                </div>
+                <span class="select-pill">简体中文　›</span>
+              </div>
+              <div class="setting-row">
+                <div>
+                  <div class="setting-title">外观</div>
+                  <div class="setting-desc">选择浅色、深色，或跟随系统。</div>
+                </div>
+                <span class="theme-choice"><span class="selected">浅色</span><span>深色</span><span>跟随系统</span></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="settings-group">
+            <h3>通知</h3>
+            <div class="settings-card">
+              <div class="setting-row sound-row">
+                <div>
+                  <div class="setting-title">会话完成提示音</div>
+                  <div class="setting-desc">会话运行结束后播放一段三音提示音，开启时会试听。</div>
+                </div>
+                <span class="mock-switch" role="switch" aria-checked="true" aria-label="会话完成提示音"><span class="thumb"></span></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="settings-group">
+            <h3>数据管理</h3>
+            <div class="settings-card">
+              <div class="setting-row">
+                <div>
+                  <div class="setting-title">在使用官方模型 API 时上传 Session Log</div>
+                  <div class="setting-desc">帮助改进 DeepSeek 模型与产品。</div>
+                </div>
+                <span class="mock-switch" style="background: #c7cedb;"><span class="thumb" style="margin-left: 0; background: #ffffff;"></span></span>
+              </div>
+            </div>
+          </div>
+
+          <p class="save-hint">更改会立即保存，无需重启。</p>
+        </section>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

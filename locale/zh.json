@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek API 余额栏",
+    "description": "开发者：蓝色大肥鱼，用途：作者个人使用。非官方社区插件。在 DSH 底部常驻显示 DeepSeek 官方 API Key 的余额（总额、赠送、充值），并在会话运行结束后播放可关闭的三音提示音。点击余额栏可打开 dsh-context 的上下文洞察页面（未安装时会弹窗提示安装）；进入后同一位置会变成「返回会话」。右侧按钮用于手动刷新。提示音开关位于 设置 → 通用设置 → 通知。只查询官方 https://api.deepseek.com/user/balance 接口；自定义或中转地址不会收到 API Key。与 DeepSeek 官方及 dsh-context 作者无隶属或背书关系。"
+  }
+}

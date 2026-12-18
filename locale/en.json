@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek API balance bar",
+    "description": "Developed by 蓝色大肥鱼 for the author's personal use. Unofficial community plugin. Shows the official DeepSeek API-key balance — total, granted, and topped-up amounts — in a slim bar at the bottom of DSH, and plays an optional three-note chime when a session finishes running. Click the balance to open dsh-context's Context Insights page (a dialog offers the plugin address when it is missing); while that page is open the same control becomes Back to conversation. The completion-sound switch is in Settings → General → Notifications. The bar reads only the official https://api.deepseek.com/user/balance endpoint; custom or proxy endpoints are never sent the API key. Not affiliated with or endorsed by DeepSeek or the dsh-context author."
+  }
+}

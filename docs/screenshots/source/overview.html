@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>DSH API 余额栏 — 演示界面</title>
+  <link rel="stylesheet" href="common.css">
+</head>
+<body>
+  <div class="titlebar">
+    <div class="tb-leading">
+      <span class="tb-icon">▣</span>
+      <span>应用</span>
+      <span>编辑</span>
+    </div>
+    <div class="tb-right">
+      <span class="demo-badge">DEMO · 演示数据</span>
+      <div class="window-controls"><span>—</span><span>□</span><span class="close">×</span></div>
+    </div>
+  </div>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-word">deepseek</span>
+        <span class="brand-pill">HARNESS</span>
+      </div>
+      <div class="new-chat">＋ <span>新会话</span></div>
+      <nav class="nav">
+        <div class="nav-item"><span class="glyph">✧</span>插件</div>
+        <div class="nav-item"><span class="glyph">◷</span>自动化任务</div>
+        <div class="nav-item"><span class="glyph">▤</span>上下文洞察</div>
+        <div class="nav-item"><span class="glyph">⠿</span>更多</div>
+      </nav>
+      <div class="sidebar-label">工作区</div>
+      <div class="workspace-name"><span class="ws-icon">▱</span> 示例工作区</div>
+      <div class="session active">周末行程整理 <span>刚刚</span></div>
+      <div class="session">读书笔记整理 <span>18 分钟</span></div>
+      <div class="session">家庭预算草稿 <span>1 小时</span></div>
+      <div class="session">摄影器材清单 <span>昨天</span></div>
+      <div class="session">英语学习计划 <span>2 天前</span></div>
+      <div class="sidebar-foot">⋯ 更多</div>
+    </aside>
+
+    <main class="main">
+      <header class="main-head">
+        <h1 class="main-title">周末行程整理</h1>
+        <span class="mode-pill">✧ 创造模式</span>
+        <div class="head-right">
+          <span class="head-icon">◫</span>
+          <span class="head-icon">↗</span>
+          <span class="head-icon">⋯</span>
+          <span class="head-icon">▥</span>
+        </div>
+      </header>
+      <div class="tabs">
+        <span class="tab active">对话</span>
+        <span class="tab">轨迹</span>
+        <span class="tab">上下文</span>
+        <span class="tab">编队</span>
+        <span class="tab">⋯</span>
+      </div>
+
+      <section class="chat">
+        <div class="chat-inner">
+          <div class="user-row">
+            <div class="user-bubble">帮我把周末的两天行程整理成一份简洁清单，尽量轻量一点。</div>
+          </div>
+          <div class="assistant">
+            <div class="assistant-head">
+              <span class="assistant-mark">D</span>
+              <span>DeepSeek</span>
+              <span>·</span>
+              <span>已完成，用时 4 秒</span>
+            </div>
+            <p>可以，下面是一份不赶时间的周末安排：</p>
+            <ul class="answer-list">
+              <li><b>周六上午</b>：城市公园散步，顺路买咖啡。</li>
+              <li><b>周六下午</b>：逛独立书店，晚上在家做饭。</li>
+              <li><b>周日上午</b>：整理房间，留出一小时读书。</li>
+              <li><b>周日下午</b>：轻松收尾，提前准备下周的物品。</li>
+            </ul>
+            <div class="answer-card"><b>带上的东西：</b> 水杯、雨伞、帆布袋、充电宝。<br><b>小提醒：</b> 每天只安排两件主要活动，别把时间排满。</div>
+            <div class="done-line">已完成 · 用时 4 秒</div>
+          </div>
+        </div>
+      </section>
+
+      <div class="composer-zone">
+        <div class="composer-inner">
+          <div class="composer-stats">
+            <span>◴ 2 轮 6 步 · 186 tok/s</span>
+            <span>▤ 8.6k tok · 缓存命中 97%</span>
+            <span>◔ 上下文已用 16%</span>
+          </div>
+          <div class="composer">
+            <div class="composer-placeholder">发消息或创建任务，/ 调用指令，@ 文件或对话</div>
+            <div class="composer-tools">
+              <span class="composer-plus">+</span>
+              <span class="composer-tag">◉ 工作区内修改⌄</span>
+              <span class="composer-spacer"></span>
+              <span class="composer-model">1214　DeepSeek-V4.1-Flash Max⌄</span>
+              <span class="composer-send">↑</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="bottom-bar">
+        <div class="bottom-inner">
+          <div class="bar-context">
+            <span class="bar-label">API 余额：</span>
+            <span class="bar-metric"><span class="bar-muted">总额&nbsp;</span><strong class="bar-amount">¥128.50</strong></span>
+            <span class="bar-sep">｜</span>
+            <span class="bar-metric"><span class="bar-muted">赠送&nbsp;</span><strong class="bar-amount">¥8.50</strong></span>
+            <span class="bar-sep">｜</span>
+            <span class="bar-metric"><span class="bar-muted">充值&nbsp;</span><strong class="bar-amount">¥120.00</strong></span>
+            <span class="bar-action">上下文洞察 →</span>
+            <span class="bar-meta">更新于 09:41</span>
+          </div>
+          <span class="bar-refresh">↻</span>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <div class="mock-missing-root" id="missingDialog" hidden>
+    <div class="mock-missing-mask"></div>
+    <div class="mock-missing-dialog" role="dialog" aria-modal="true" aria-labelledby="missingTitle">
+      <h2 id="missingTitle">需要安装 dsh-context 插件</h2>
+      <p>余额栏的「上下文洞察」入口由 dsh-context 提供，当前未检测到它已安装或已启用。</p>
+      <div class="mock-missing-address">插件地址：<a href="https://github.com/bowenliang123/dsh-context">https://github.com/bowenliang123/dsh-context</a></div>
+      <p class="mock-missing-hint">请在 DSH 的插件页面安装并启用 dsh-context，或访问上面的地址了解安装方式，然后再次点击余额栏。</p>
+      <div class="mock-missing-actions"><button type="button" class="mock-missing-close">关闭</button></div>
+    </div>
+  </div>
+
+  <script>
+    const params = new URLSearchParams(location.search)
+    if (params.get('theme') === 'dark') document.body.classList.add('theme-dark')
+    if (params.get('dialog') === '1') document.getElementById('missingDialog').hidden = false
+  </script>
+</body>
+</html>
